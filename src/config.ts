@@ -15,7 +15,10 @@ export type ModuleName = (typeof MODULE_NAMES)[number];
 export const PACKAGE_INFO: { name: string; version: string } = (() => {
   try {
     const pkg = JSON.parse(fs.readFileSync(path.join(PACKAGE_ROOT, "package.json"), "utf8"));
-    return { name: String(pkg.name), version: String(pkg.version) };
+    // The MCP server identity stays "mcp-bridge" regardless of the npm package name
+    // (which may be scoped, e.g. "@mcpflorida/mcp-bridge").
+    const name = String(pkg.name).replace(/^@[^/]+\//, "");
+    return { name, version: String(pkg.version) };
   } catch {
     return { name: "mcp-bridge", version: "0.0.0" };
   }

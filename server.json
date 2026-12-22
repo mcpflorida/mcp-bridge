@@ -1,0 +1,54 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcpflorida/mcp-bridge",
+  "title": "MCP Bridge",
+  "description": "Secure MCP server for small businesses: files, email, calendar and business data.",
+  "repository": {
+    "url": "https://github.com/mcpflorida/mcp-bridge",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@mcpflorida/mcp-bridge",
+      "version": "0.2.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MCP_FILES_ROOT",
+          "description": "Optional. Folder the AI may read (read-only). Defaults to the bundled demo business."
+        },
+        {
+          "name": "MCP_BUSINESS_DIR",
+          "description": "Optional. Folder with customers, invoices and inventory (.csv or .json). Defaults to demo data."
+        },
+        {
+          "name": "MCP_CALENDAR_ICS",
+          "description": "Optional. Path or https URL of an .ics calendar file or feed."
+        },
+        {
+          "name": "MCP_IMAP_HOST",
+          "description": "Optional. IMAP host for a real mailbox. Defaults to demo email."
+        },
+        {
+          "name": "MCP_IMAP_USER",
+          "description": "Optional. IMAP username (usually the email address)."
+        },
+        {
+          "name": "MCP_IMAP_PASSWORD",
+          "description": "Optional. IMAP app password (not your main password).",
+          "isSecret": true
+        },
+        {
+          "name": "MCP_READ_ONLY",
+          "description": "Optional. Set to true to block every tool that changes data."
+        }
+      ]
+    }
+  ]
+}

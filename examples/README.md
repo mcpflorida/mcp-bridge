@@ -17,4 +17,4 @@ Important honesty notes:
 - `frontdesk-bot` expects a `public/` folder inside your files folder (the demo data has one).
 - ChatGPT's own connector screen cannot send a static bearer token at the time of writing; see the notes inside `remote-http-mcp.json`.
 
-Delete the `env` lines you don't need. With no `env` at all, MCP Bridge runs on its bundled demo business. Once the package is on npm you can replace `"command": "node", "args": [".../dist/index.js"]` with `"command": "npx", "args": ["-y", "mcp-bridge"]`.
+Delete the `env` lines you don't need. With no `env` at all, MCP Bridge runs on its bundled demo business. Once the package is on npm you can replace `"command": "node", "args": [".../dist/index.js"]` with `"command": "npx", "args": ["-y", "@mcpflorida/mcp-bridge"]`.

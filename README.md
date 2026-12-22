@@ -33,6 +33,22 @@ npm run demo       # live walkthrough + self-check; ends with a PASS/FAIL table
 npm start          # run the server on demo data (stdio)
 ```
 
+**Or run it straight from npm** (no clone needed), once the package is published there:
+
+```bash
+npx -y @mcpflorida/mcp-bridge          # run the server on demo data (stdio)
+npx -y @mcpflorida/mcp-bridge --help   # all options
+```
+
+In an MCP client config you can then use `"command": "npx", "args": ["-y", "@mcpflorida/mcp-bridge"]` instead of pointing at a local `dist/index.js`. Until the npm package is published, use the git clone steps above.
+
+**Or run it in Docker** (from a clone of this repo):
+
+```bash
+docker build -t mcp-bridge .
+docker run -i --rm mcp-bridge          # stdio; -i keeps the protocol channel open
+```
+
 `npm run demo` starts the real server, connects a real MCP client, walks through a day of small-business tasks, then attacks the server (path traversal, a phishing email with hidden instructions, forbidden tools, request floods) and shows each defense working. It exits with code 0 only if every check passes. It uses a temporary folder and never touches your files.
 
 ### Connect it to an AI app
@@ -245,7 +261,7 @@ See [SUPPORT.md](SUPPORT.md). Short version: an AI may give first answers and wi
 
 ## Roadmap
 
-Gmail / Microsoft Graph providers, hashed tokens and rotation, OAuth for HTTP, QuickBooks / Stripe / Square connectors, CalDAV write-back, an `npx` release on npm.
+Gmail / Microsoft Graph providers, hashed tokens and rotation, OAuth for HTTP, QuickBooks / Stripe / Square connectors, CalDAV write-back, a container image on Docker Hub.
 
 ## License
 

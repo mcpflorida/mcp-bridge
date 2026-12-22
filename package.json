@@ -1,6 +1,9 @@
 {
-  "name": "mcp-bridge",
+  "name": "@mcpflorida/mcp-bridge",
   "version": "0.2.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Universal Model Context Protocol (MCP) reference server: your files, email, calendar and business data behind one standard socket any AI can plug into. Built for small businesses.",
   "type": "module",
   "license": "MIT",
