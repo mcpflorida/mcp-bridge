@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.mcp-bridge/
+*.log
+.DS_Store
+.idea/
+.vscode/
+consumers.json
+*.audit.jsonl
+audit*.jsonl

@@ -1,0 +1,60 @@
+{
+  "_readme": "Copy to consumers.json (git-ignored), replace every token with its own random value (openssl rand -hex 32), then start MCP Bridge with MCP_CONSUMERS_FILE=./consumers.json. Once this file is set the server is default-deny: unknown tokens and unknown consumers are rejected. A consumer can only ever have LESS access than the server-wide settings.",
+  "consumers": [
+    {
+      "id": "owner-claude",
+      "description": "The owner's Claude Desktop: everything, but still rate limited.",
+      "modules": [
+        "files",
+        "email",
+        "calendar",
+        "business"
+      ],
+      "readOnly": false,
+      "rateLimitMax": 120,
+      "rateLimitWindowMs": 60000,
+      "token": "REPLACE-with-a-long-random-token-owner"
+    },
+    {
+      "id": "bookkeeper-cursor",
+      "description": "Cursor, used for bookkeeping scripts: customers, invoices and inventory, read-only. No email, no calendar, no documents.",
+      "modules": [
+        "business"
+      ],
+      "readOnly": true,
+      "rateLimitMax": 60,
+      "token": "REPLACE-with-a-long-random-token-books"
+    },
+    {
+      "id": "frontdesk-bot",
+      "description": "Windsurf / website front-desk assistant: public documents and the calendar only, read-only.",
+      "modules": [
+        "files",
+        "calendar"
+      ],
+      "allowTools": [
+        "files_list",
+        "files_read",
+        "files_search",
+        "calendar_list_events",
+        "calendar_check_availability"
+      ],
+      "readOnly": true,
+      "filesSubdir": "public",
+      "rateLimitMax": 30,
+      "rateLimitWindowMs": 60000,
+      "token": "REPLACE-with-a-long-random-token-front"
+    },
+    {
+      "id": "remote-assistant",
+      "description": "A remote assistant over HTTPS: may look at the calendar and book appointments, nothing else.",
+      "token": "REPLACE-with-a-long-random-token-remote",
+      "modules": [
+        "calendar"
+      ],
+      "denyTools": [],
+      "readOnly": false,
+      "rateLimitMax": 20
+    }
+  ]
+}

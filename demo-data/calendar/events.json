@@ -1,0 +1,114 @@
+[
+  {
+    "id": "evt-001",
+    "title": "Staff stand-up",
+    "start": "today 08:00",
+    "end": "today 08:15",
+    "location": "Shop",
+    "attendees": [
+      "Luis",
+      "Chen",
+      "Rosa"
+    ]
+  },
+  {
+    "id": "evt-002",
+    "title": "Oakridge Dental: water heater follow-up",
+    "start": "today 10:00",
+    "end": "today 11:00",
+    "location": "Oakridge Dental, 18 Pier St",
+    "description": "Check anode rod and discuss maintenance plan.",
+    "attendees": [
+      "Luis"
+    ]
+  },
+  {
+    "id": "evt-003",
+    "title": "Lunch / parts run to Coastal Plumbing Supply",
+    "start": "today 12:00",
+    "end": "today 13:00"
+  },
+  {
+    "id": "evt-004",
+    "title": "Estimate: Marcus Hill bathroom faucet",
+    "start": "today 14:30",
+    "end": "today 15:30",
+    "location": "41 Elm Court",
+    "attendees": [
+      "Chen"
+    ]
+  },
+  {
+    "id": "evt-005",
+    "title": "Greenleaf Café: dishwasher drain",
+    "start": "+1d 08:30",
+    "end": "+1d 10:00",
+    "location": "Greenleaf Café, 5 Main St",
+    "attendees": [
+      "Luis"
+    ]
+  },
+  {
+    "id": "evt-006",
+    "title": "Annual furnace tune-up: Okafor",
+    "start": "+1d 13:00",
+    "end": "+1d 14:00",
+    "location": "27 Birch Lane",
+    "attendees": [
+      "Chen"
+    ]
+  },
+  {
+    "id": "evt-007",
+    "title": "Call Lakeview Church re: heating estimate",
+    "start": "+2d 09:00",
+    "end": "+2d 09:30",
+    "attendees": [
+      "Dana"
+    ]
+  },
+  {
+    "id": "evt-008",
+    "title": "Riverside Apartments: boiler inspection (building A)",
+    "start": "+3d 09:00",
+    "end": "+3d 12:00",
+    "location": "Riverside Apartments, 300 Harbor Rd",
+    "attendees": [
+      "Luis",
+      "Chen"
+    ]
+  },
+  {
+    "id": "evt-009",
+    "title": "Bookkeeping & invoicing",
+    "start": "+4d 15:00",
+    "end": "+4d 16:30",
+    "attendees": [
+      "Dana",
+      "Rosa"
+    ]
+  },
+  {
+    "id": "evt-010",
+    "title": "Sunny Days Daycare: spigot repair",
+    "start": "+6d 10:00",
+    "end": "+6d 11:00",
+    "location": "Sunny Days Daycare, 9 Maple Ave",
+    "attendees": [
+      "Chen"
+    ]
+  },
+  {
+    "id": "evt-011",
+    "title": "Quarterly insurance review",
+    "start": "+9d 11:00",
+    "end": "+9d 12:00",
+    "location": "Phone"
+  },
+  {
+    "id": "evt-012",
+    "title": "Past: vendor call with Northline",
+    "start": "-2d 15:00",
+    "end": "-2d 15:30"
+  }
+]

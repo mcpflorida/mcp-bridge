@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mcp-bridge": {
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-bridge/dist/index.js"],
+      "env": {
+        "MCP_CONSUMERS_FILE": "/absolute/path/to/mcp-bridge/consumers.json",
+        "MCP_CONSUMER_ID": "bookkeeper-cursor",
+        "MCP_BUSINESS_DIR": "/absolute/path/to/your/business/data",
+        "MCP_AUDIT_LOG": "/absolute/path/to/mcp-bridge-audit.jsonl"
+      }
+    }
+  }
+}

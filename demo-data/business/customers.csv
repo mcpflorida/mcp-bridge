@@ -1,0 +1,11 @@
+id,name,contact,email,phone,city,tags,customer_since,notes
+C001,Greenleaf Café,Priya Patel,priya@greenleafcafe.example,555-0101,Harborview,commercial;restaurant,-420d,Health inspection every spring and fall; prefers early-morning visits
+C002,Oakridge Dental,Dr. Kim,frontdesk@oakridgedental.example,555-0102,Harborview,commercial;maintenance-plan,-610d,Interested in the maintenance plan
+C003,Tom & Linda Brennan,Tom Brennan,tom.brennan@mail.example,555-0103,Eastport,residential,-900d,9-year-old 40-gal water heater
+C004,Sunny Days Daycare,Ms. Tran,director@sunnydays.example,555-0104,Harborview,commercial,-300d,Net 30; kid-safe fixtures only
+C005,Marcus Hill,Marcus Hill,marcus.hill@mail.example,555-0105,Eastport,residential,-60d,New customer; supplies own fixtures
+C006,Riverside Apartments LLC,Jordan Reyes,manager@riversideapts.example,555-0106,Harborview,commercial;property-manager;contract,-780d,Needs PO number on every invoice; accounting pays within a week of a clean invoice
+C007,Bella's Boutique,Bella Moreno,bella@bellasboutique.example,555-0107,Harborview,commercial;retail,-500d,Pays promptly by card
+C008,Okafor Family,Chinwe Okafor,chinwe.okafor@mail.example,555-0108,Eastport,residential;maintenance-plan,-1100d,Annual furnace tune-up each fall
+C009,Lakeview Church,Pastor Ruth Alvarez,office@lakeviewchurch.example,555-0109,Lakeview,commercial;nonprofit,-200d,Board approves spending; estimates needed before board meetings
+C010,Summit Fitness Studio,Alex Rivera,hello@summitfitness.example,555-0110,Harborview,commercial,-350d,Occasional cash-flow delays; usually pays after a reminder

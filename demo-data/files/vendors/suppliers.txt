@@ -1,0 +1,5 @@
+Supplier contacts
+-----------------
+Coastal Plumbing Supply: orders@coastalplumbing.example, (555) 010-0300, account #HL-2291, net 30
+Northline HVAC Parts:   sales@northline.example,        (555) 010-0377, account 88412, free delivery over $400
+BrightWorks Electrical: rep@brightworks.example,        (555) 010-0455, account HLHS, 2-day shipping

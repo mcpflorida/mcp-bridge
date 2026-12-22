@@ -1,0 +1,19 @@
+id,customer_id,issue_date,due_date,amount,amount_paid,paid_date,status,description
+INV-1001,C007,-95d,-95d,480.00,480.00,-93d,paid,Sink and disposal repair
+INV-1002,C001,-88d,-58d,1260.00,1260.00,-52d,paid,Grease trap service and drain cleaning
+INV-1003,C008,-80d,-80d,129.00,129.00,-80d,paid,Annual furnace tune-up
+INV-1004,C006,-72d,-42d,3450.00,3450.00,-35d,paid,Boiler servicing - building B
+INV-1005,C002,-60d,-30d,1150.00,1150.00,-28d,paid,Water heater install (40 gal)
+INV-1006,C006,-55d,-25d,2890.00,0.00,,unpaid,Boiler inspection - building A (PO 44817 pending)
+INV-1007,C010,-52d,-22d,640.00,0.00,,unpaid,Water line repair - shower room
+INV-1008,C004,-45d,-15d,780.00,300.00,-10d,unpaid,Toilet replacements (3 units) - partial payment received
+INV-1009,C003,-40d,-40d,165.00,165.00,-40d,paid,Drain cleaning - kitchen
+INV-1010,C001,-33d,-3d,420.00,0.00,,unpaid,Dishwasher line replacement
+INV-1011,C007,-25d,-25d,310.00,310.00,-24d,paid,Faucet install x2
+INV-1012,C009,-20d,10d,1875.00,0.00,,unpaid,Fellowship hall radiator bleed and valve replacement
+INV-1013,C002,-18d,12d,289.00,289.00,-5d,paid,Maintenance plan - annual
+INV-1014,C005,-9d,-9d,140.00,140.00,-9d,paid,Faucet install
+INV-1015,C006,-6d,24d,1960.00,0.00,,unpaid,Backflow preventer test - all buildings
+INV-1016,C003,-2d,-2d,150.00,0.00,,unpaid,Emergency call-out - water heater leak
+INV-1017,C008,today,30d,95.00,0.00,,draft,Thermostat adjustment
+INV-1018,C010,-70d,-40d,200.00,0.00,,void,Duplicate of INV-1007 (voided)

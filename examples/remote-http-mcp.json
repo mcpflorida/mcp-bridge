@@ -1,0 +1,30 @@
+{
+  "_readme": "For clients that connect to a remote Streamable HTTP MCP server. Start the bridge with: MCP_CONSUMERS_FILE=./consumers.json MCP_HTTP_HOST=0.0.0.0 npm run start:http, and put it behind HTTPS (reverse proxy such as Caddy or nginx). Each client sends its own consumer's token as a Bearer token; the bridge decides what that client may do from the token alone. Replace the URL and token placeholders.",
+  "generic_streamable_http_client": {
+    "mcpServers": {
+      "mcp-bridge-remote": {
+        "url": "https://bridge.example.com/mcp",
+        "headers": {
+          "Authorization": "Bearer <the remote-assistant consumer's token>"
+        }
+      }
+    }
+  },
+  "openai_responses_api_tool": {
+    "type": "mcp",
+    "server_label": "mcp_bridge",
+    "server_description": "Harbor Light's calendar (read and book appointments only).",
+    "server_url": "https://bridge.example.com/mcp",
+    "authorization": "<the remote-assistant consumer's token>",
+    "allowed_tools": [
+      "calendar_list_events",
+      "calendar_check_availability",
+      "calendar_create_event"
+    ],
+    "require_approval": "always"
+  },
+  "_notes": [
+    "ChatGPT's own connector screen (as of this writing) offers no-auth or OAuth, not a static bearer token. If you cannot paste a bearer token there, use the OpenAI API form above, or another client that supports custom headers.",
+    "Cloud-hosted clients cannot reach localhost. Expose the bridge only over HTTPS with a token; never expose it over plain HTTP."
+  ]
+}

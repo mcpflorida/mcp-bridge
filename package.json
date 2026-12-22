@@ -1,0 +1,72 @@
+{
+  "name": "mcp-bridge",
+  "version": "0.2.0",
+  "description": "Universal Model Context Protocol (MCP) reference server: your files, email, calendar and business data behind one standard socket any AI can plug into. Built for small businesses.",
+  "type": "module",
+  "license": "MIT",
+  "author": "mcpflorida",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "claude",
+    "cursor",
+    "small-business",
+    "email",
+    "calendar",
+    "invoices",
+    "imap",
+    "ics",
+    "mcp-server"
+  ],
+  "bin": {
+    "mcp-bridge": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "demo-data",
+    "examples",
+    ".env.example",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --transport http",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "prepare": "npm run build",
+    "demo": "node examples/demo.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "optionalDependencies": {
+    "imapflow": "^2.15.1",
+    "mailparser": "^3.15.7",
+    "nodemailer": "^10.6.10"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mcpflorida/mcp-bridge.git"
+  },
+  "homepage": "https://github.com/mcpflorida/mcp-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/mcpflorida/mcp-bridge/issues"
+  },
+  "mcpName": "io.github.mcpflorida/mcp-bridge"
+}

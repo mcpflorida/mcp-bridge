@@ -1,0 +1,19 @@
+sku,name,type,category,unit,price,cost,qty_on_hand,reorder_level,supplier
+P-1001,Furnace filter 16x25x1 (MERV 8),product,HVAC,each,12.99,6.40,8,15,Northline HVAC Parts
+P-1002,Furnace filter 20x25x1 (MERV 11),product,HVAC,each,17.99,9.10,22,12,Northline HVAC Parts
+P-1003,PEX-A 3/4in crimp fitting assortment,product,Plumbing,kit,39.00,21.50,3,5,Coastal Plumbing Supply
+P-1004,Ball valve 3/4in brass,product,Plumbing,each,14.50,7.20,18,10,Coastal Plumbing Supply
+P-1005,Water heater anode rod (magnesium 44in),product,Plumbing,each,29.00,14.75,7,4,Coastal Plumbing Supply
+P-1006,Toilet fill valve universal,product,Plumbing,each,11.99,4.60,5,8,Coastal Plumbing Supply
+P-1007,Programmable thermostat,product,HVAC,each,64.00,38.00,6,3,Northline HVAC Parts
+P-1008,GFCI outlet 15A white,product,Electrical,each,18.50,9.90,14,6,BrightWorks Electrical
+P-1009,Pipe-freeze protection kit,product,Seasonal,kit,24.00,12.00,2,6,Coastal Plumbing Supply
+P-1010,Silicone caulk (kitchen & bath),product,Supplies,tube,8.49,3.70,26,10,Coastal Plumbing Supply
+P-1011,Drain snake 25ft hand auger,product,Tools,each,32.00,17.00,4,2,Coastal Plumbing Supply
+S-2001,Standard labor (1 tech),service,Labor,hour,95.00,,,,
+S-2002,Emergency call-out fee,service,Labor,visit,150.00,,,,
+S-2003,Drain cleaning - single fixture,service,Plumbing,flat,165.00,,,,
+S-2004,Faucet or toilet install,service,Plumbing,flat,140.00,,,,
+S-2005,40-gal water heater install,service,Plumbing,flat,1150.00,,,,
+S-2006,Annual furnace tune-up,service,HVAC,flat,129.00,,,,
+S-2007,Maintenance plan (2 visits/yr),service,Plans,year,289.00,,,,

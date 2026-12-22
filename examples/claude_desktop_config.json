@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mcp-bridge": {
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-bridge/dist/index.js"],
+      "env": {
+        "MCP_CONSUMERS_FILE": "/absolute/path/to/mcp-bridge/consumers.json",
+        "MCP_CONSUMER_ID": "owner-claude",
+        "MCP_FILES_ROOT": "/absolute/path/to/your/business/documents",
+        "MCP_BUSINESS_DIR": "/absolute/path/to/your/business/data",
+        "MCP_CALENDAR_ICS": "/absolute/path/to/your/calendar.ics",
+        "MCP_AUDIT_LOG": "/absolute/path/to/mcp-bridge-audit.jsonl"
+      }
+    }
+  }
+}
